@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Education</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Home</a>
+      <nav class="nav">
+        <a href="about.html">About me</a>
+        <a href="education.html" class="active">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container">
+      <h1>Education</h1>
+      <div class="timeline">
+        <div class="timeline1-item">
+          <h4>Human Life Science Engineering - BSc Eng</h4>
+          <p class="muted">09/2024 - Present</p>
+          <p>Currently studying Human life science engineering.</p>
+        </div>
+        <div class="timeline2-item">
+          <h4> Medicine</h4>
+          <p class="muted">02/2024 - 06/2024</p>
+          <p>Finished one semester of medicine at Panum Instituttet.</p>
+        </div>
+        <div class="timeline3-item">
+          <h4>High School - STX</h4>
+          <p class="muted">08/2020 - 07/2023</p>
+          <p>Graduated from high school in 2023 with an average of 11,6
+            and an OEG diploma for my contribution to the school as OEG mentor.</p>
+        </div>
+      </div>
+      <br>
+      <div class="masonry-grid">
+      <img src="OEG-diplom-Alisha-Goandal.jpeg">
+    </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Alisha Mahnoor Fatimah Goandal</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => nav.classList.toggle('open'));
+    document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+  </script>
+</body>
+</html>

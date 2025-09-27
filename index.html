@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Alisha Goandal</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+  <!-- HEADER (all pages)-->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Home</a>
+      <nav class="nav">
+        <a href="about.html">About me</a>
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO/FRONT PAGE -->
+  <main>
+    <section class="hero">
+      <div class="hero-inner container">
+        <div class="hero-image">
+          <img src="Picture-of-me.jpeg"/>
+        </div>
+        <div class="hero-text">
+          <h1>Hi, I’m <span class="accent">Alisha </span></h1>
+          <h2> Human life science engineering student</h2>
+          <p class="lead">
+            Welcome to my personal website, I am so glad to have you here! Feel free to take a look around.
+            I am a student at DTU, interested in the field of biomedicine and healthcare technology.
+          </p>
+          <div class="hero-actions">
+            <a href="about.html" class="btn">About me</a>
+            <a href="contact.html" class="btn ghost">Get in touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- QUICK LINKS -->
+<section class="quick-links container">
+  <div class="quick-grid">
+    <a href="about.html" class="quick-card">
+      <img src="aboutlogo.jpeg" alt="About" />
+      <span>About me</span>
+    </a>
+    <a href="education.html" class="quick-card">
+      <img src="educationlogo.jpeg" alt="Education" />
+      <span>Education</span>
+    </a>
+    <a href="experience.html" class="quick-card">
+      <img src="experiencelogo.jpeg" alt="Experience" />
+      <span>Experience</span>
+    </a>
+    <a href="contact.html" class="quick-card">
+      <img src="contactlogo.jpeg" alt="Contact" />
+      <span>Contact</span>
+    </a>    
+  </div>
+</section>
+
+
+  <!-- FOOTER (all pages) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Alisha Mahnoor Fatimah Goandal</p>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/alisha-goandal" aria-label="LinkedIn">in</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // mobile menu toggle
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => nav.classList.toggle('open'));
+    document.querySelectorAll('.nav a').forEach(a =>
+      a.addEventListener('click', () => nav.classList.remove('open'))
+    );
+  </script>
+
+</body>
+</html>

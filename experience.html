@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Experience</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Home</a>
+      <nav class="nav">
+        <a href="about.html">About me</a>
+        <a href="education.html">Education</a>
+        <a href="experience.html" class="active">Experience</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container">
+      <h1>Experience</h1>
+      <h2>Work Experience</h2>
+      <div class="experience-grid">
+        <div class="job">
+          <h3> Tutor - MentorDanmark</h3>
+          <p class="muted">07/2023 - 10/2023</p>
+          <p><strong>Responsibilities:</strong></p>
+          <ul>
+            <li>Responsible for a teaching course with a student.</li>
+            <li>Main task was to provide homework assistance to primary and high school students.</li>
+            <li>Identified the student's academic challenges through conversations.</li>
+            <li>Tailored the lessons to the student, according to their needs, to close specific learning gaps.</li>
+            <li>Preparation of teaching materials.</li>
+        </ul>
+        </div>
+        <div class="job">
+          <h3> OEG Mentor - Ørestad Gymnasium</h3>
+          <p class="muted">2022 - 2023</p>
+          <p><strong>Responsibilities:</strong></p>
+          <ul>
+          
+          <li>Responsible for structuring mentoring program for a mentee.</li>
+          <li>Identified study habits and individual challenges through conversations with the mentee.</li>
+          <li>Developed tailored plans in collaboration with the mentee.</li>
+          <li>Monitored progress weekly, adjusted goals, and adapted the program as needed.</li>
+          <li>Combined a semi-formal approach with personal dialogue to create a safe and supportive environment, focusing on long-term development.</li>
+          <li>Learned time management and organizational skills.</li>
+        </div>
+        <div class="job">
+          <h3> Cafe Worker - Good Food</h3>
+          <p class="muted">05/2022 - 02/2023</p>
+          <p><strong>Responsibilities:</strong></p>
+          <ul>
+            <li>Providing customer service.</li>
+            <li>Collaborating with colleagues.</li>
+            <li>Operated the cash register and handled payments.</li>
+            <li>Maintained a clean and organized work environment in accordance with hygiene requirements.</li>
+            <li>Prepared food and beverages according to high quality standards.</li>
+            <li>Received and processed orders.</li>
+            <li>Restocked products.</li>
+            <li>Opening and closing of the café.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+   <section class="section container">
+    <h2>Voluntary Work</h2>
+    <div class="experience-grid">
+      <div class="job">
+        <h3>Volunteer- IEE EMBC 2025</h3>
+        <p class="muted">07/2025</p>
+        <p>Was part of the volunteer team for Copenhagen MedTech at the 47th
+           annual biomedical conference, EMBC, held by IEEE.</p>
+      </div>
+    </div>
+    <br>
+    <div class="masonry-grid">
+      <img src="b2e0f9d7-366c-47ee-9cd2-9d3b7502e2c8.jpeg">
+      <img src="ff461de3-2900-4638-b393-47bf25901988.jpeg">
+      <img src="d2395e1b-6212-4106-841d-c786b894800c.jpeg">
+    </div>
+  </section>
+
+  
+</main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Alisha Mahnoor Fatimah Goandal</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => nav.classList.toggle('open'));
+    document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+  </script>
+</body>
+</html>
